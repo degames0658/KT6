@@ -1,0 +1,110 @@
+.content{
+    display: grid;
+    background-color: rgb(197, 197, 197);
+    border: 1px solid rgb(160, 160, 160);
+}
+.ses{
+    grid-row: 1/2;
+    text-align: center;
+    margin: 4px;
+}
+.glavn{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+}
+.upp{
+   display: grid;
+   grid-template-columns:   1fr 1fr 
+}
+.search{
+    padding-left: 25%;
+    padding-top: 6%;
+}
+.HZ{
+    border: 1px solid rgb(160, 160, 160);
+    background-color: rgb(168, 168, 168);
+    height: 150px;
+
+}
+.text1{
+    font-size: 30px;
+    color: rgb(72, 72, 72);
+}
+.text2{
+    font-size: large;
+    color: rgb(131, 131, 131);
+}
+.cheto{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+span{
+    background-color: aqua;
+}
+.osn{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+.gg{
+    background-color: rgb(175, 174, 174);
+}
+.one{
+    display: flex;
+    flex-direction: column;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    background-color: red;
+    position: relative;
+    /* grid-row-start: 1;
+    grid-row-end: auto; */
+}
+.two{
+    grid-column-start: 4;
+    grid-column-end: 7;
+    background-color: orange;
+    position: relative;
+}
+.three{
+    grid-column-start: -7;
+    grid-column-end: -5;
+    background-color: yellow;
+}
+.four{
+    grid-column-start: -5;
+    grid-column-end: -3;
+    background-color: greenyellow;
+}
+.five{
+    grid-column-start: -3;
+    grid-column-end: -1;
+    background-color: aqua;
+}
+.imga{
+    position: absolute;
+    bottom: 25px;
+    padding: 70px;
+    width: 10px;
+    margin-left: 10px;
+    background-color: beige;
+}
+.imgaa{
+    background-color: beige;
+    padding: 17px;
+}
+.kfj{
+    display: grid;  
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: repeat(3, 1fr);
+}
+.hhh{
+    padding:50px;
+    background-color: blueviolet;
+}
+.clients{
+    display: grid;
+    column-gap: 10px;
+    grid-template-columns: repeat(7, 2fr);
+}
